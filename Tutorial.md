@@ -17,4 +17,10 @@ If you now click on "Wiki", you will get an error saying that there are no menus
 * `Title` is the text that will appear on the menu bar. 
 * `Icon` is an optional field that gives you the ability to select an icon for your new menu. You can choose a free icon from `https://fontawesome.com/v5/search`. Important: The format for the icon should always be similar to `fas fa-hand-spock` and shouldn't include any HTML code.
 * `Path` is an important field, as this will be the URL path for your menu. So if I'd name my menu "welcome", the url would be `https://auth.localhost/simplewiki/welcome/`
-* `Group` is an optional field. You can use this field to specify any alliance auth group. Only people inside that group will be able to access the menu, no matter if superadmin or not.
+* `Group` is an optional field. You can use this field to specify any alliance auth group. Only people inside that group will be able to access the menu, no matter if superadmin or not. Important: This name has to be **exactly** the same. 
+
+Here is my new menu:
+
+![](https://i.imgur.com/WBC4RPT.png)
+
+![](https://i.imgur.com/1Iq7tyV.png)
