@@ -24,3 +24,25 @@ Here is my new menu:
 ![](https://i.imgur.com/WBC4RPT.png)
 
 ![](https://i.imgur.com/1Iq7tyV.png)
+
+# Creating your first section
+
+1. Navigate over to `https://{your_auth_url_here}/admin`, login, scroll down until you find "SimpleWiki App".
+
+2. Now click on "SectionItem" and on the top right side, click on "Add Section Item"
+
+3. You should now see a few text fields. As of this writing, there are 5 fields:
+
+![](https://i.imgur.com/yfGUkVp.png)
+
+* `Title` is the text that will appear as the header of your section.
+* `Menu Path` this is the menu you want the section to link to. The name need to be exactly the same MenuItem -> Path. In my case, it would be `welcome`.
+* `Index` is the number after which the page is sorted. The lower the number the further to the top it will be. 
+* `Icon` is an optional field that gives you the ability to select an icon for your new section. You can choose a free icon from `https://fontawesome.com/v5/search`. Important: The format for the icon should always be similar to `fas fa-hand-spock` and shouldn't include any HTML code.
+* `Content` is the text that will be displayed below the title. You can use HTML code. 
+
+Here is my new section:
+
+![](https://i.imgur.com/0Pp0pIQ.png)
+
+![](https://i.imgur.com/lm59xMh.png)
