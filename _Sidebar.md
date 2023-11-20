@@ -1,0 +1,1 @@
+[Alliance Auth Docs](https://allianceauth.readthedocs.io/en/latest/)
