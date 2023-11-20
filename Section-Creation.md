@@ -6,11 +6,11 @@ You can add all the information your wiki should hold to a section. A section is
 2. Make sure you have the editor_access permission
 3. You will see on the top left side of your screen a dropdown menu called "Editor". Click on it and then go to "Edit Sections".
 
-[editor_menu]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/editor_menu.png)
 
 4. A new page will open. Slightly below the "Editor" menu you'll see a green button called "Create new section"
 
-[section_start]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/section_start.png)
 
 5. A form will open. You can now add your title and select the menu that should be associated with the section.
 
@@ -18,15 +18,15 @@ You can add all the information your wiki should hold to a section. A section is
 
 7. Below the index you'll find the icon field. You can use the following link to find new icons. Use any of the following formats: `hand-spock`, `fas fa-hand-spock`, `<i class="fas fa-hand-spock"></i>`
 
-[icon_external]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/icon_external.png)
 
 8. Finally, you'll find the content section. To format your text you can use markdown. You can find a guide under your "Editor" Menu -> "Markdown Guide".
 
-[section_content_markdown]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/section_content_markdown.png)
 
 9. Hit "Save"
 
-[wiki_final]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/wiki_final.png)
 
 ## Notes
 * The section's permissions are based on the menu's permission. If a user can't access the menu, they won't be able to access the section.
