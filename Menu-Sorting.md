@@ -6,15 +6,15 @@ In the past, you had to use an index based system to sort your menus. With the 1
 2. Make sure you have the `editor_access` permission
 3. You will see on the top left side of your screen a dropdown menu called "Editor". Click on it and then go to "Edit Menu Layout".
 
-[editor_menu]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/editor_menu.png)
 
 4. A new page will load. Here you'll find all your menus.
 
-[menu_sort_start]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/menu_sort_start.png)
 
 5. You can now drag and drop your menus in the right order, or make one menu a submenu of another. 
 
-[menu_sort_final]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/menu_sort_final.png)
 
 6. Hit "Save" and wait 3 seconds or click again on your "Wiki" on the left main menu of alliance auth.
 
