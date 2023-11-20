@@ -6,8 +6,9 @@ You need Alliance Auth 3.8 or newer and an existing installation of aa-simplewik
 
 ## Docker Guide
 1. Access the alliance auth docker container with `docker compose exec allianceauth bash`
-2. Run `auth simplewiki_migrate_v1_1`
-3. Done. 
+2. Run `auth migrate`
+3. Run `auth simplewiki_migrate_v1_1`
+4. Done. 
 
 ## Additional information
 The simplewiki migration command does not delete you existing data, it will be deleted with a future release. 
