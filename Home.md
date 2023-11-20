@@ -4,7 +4,7 @@ After you've installed the aa-simplewiki plugin, make sure to add the `simplewik
 
 If you now click on "Wiki", you will get an error saying that there are no menus. Let's create one.
 
-[wiki_preview_v1_1]
+![](https://raw.githubusercontent.com/meowosaurus/aa-simplewiki/master/images/menu_sorting.gif)
 
 ## Installation
 
