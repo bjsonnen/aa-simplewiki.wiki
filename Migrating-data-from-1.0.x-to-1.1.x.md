@@ -10,5 +10,12 @@ You need Alliance Auth 3.8 or newer and an existing installation of aa-simplewik
 3. Run `auth simplewiki_migrate_v1_1`
 4. Done. 
 
+## Standalone Guide
+1. Go into your alliance auth installation folder
+2. Navigate into the "myauth" folder
+3. Run `auth migrate`
+4. Run `auth simplewiki_migrate_v1_1`
+5. Done
+
 ## Additional information
-The simplewiki migration command does not delete you existing data, it will be deleted with a future release. 
+* The simplewiki migration command does not delete you existing data, it will be deleted with a future release. 
