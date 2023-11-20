@@ -16,7 +16,7 @@ Creating a new menu is the first step to building your wiki. Each menu serves as
 
 [menu_admin_create]
 
-6. Below the title, you'll find an icon field. You can use the following link to find new icons. Use any of the following formats: hand-spock, fas fa-hand-spock, <i class="fas fa-hand-spock"></i>
+6. Below the title, you'll find an icon field. You can use the following link to find new icons. Use any of the following formats: hand-spock, fas fa-hand-spock, `<i class="fas fa-hand-spock"></i>`
 
 [icon_external]
 
