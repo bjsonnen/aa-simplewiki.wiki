@@ -18,5 +18,15 @@ You can add all the information your wiki should hold to a section. A section is
 
 7. Below the index you'll find the icon field. You can use the following link to find new icons. Use any of the following formats: `hand-spock`, `fas fa-hand-spock`, `<i class="fas fa-hand-spock"></i>`
 
+[icon_external]
+
+8. Finally, you'll find the content section. To format your text you can use markdown. You can find a guide under your "Editor" Menu -> "Markdown Guide".
+
+[section_content_markdown]
+
+9. Hit "Save"
+
+[wiki_final]
+
 ## Notes
 * The section's permissions are based on the menu's permission. If a user can't access the menu, they won't be able to access the section.
