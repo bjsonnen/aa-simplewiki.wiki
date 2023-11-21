@@ -13,8 +13,8 @@ You need Alliance Auth 3.8 or newer and an existing installation of aa-simplewik
 ## Standalone Guide
 1. Go into your alliance auth installation folder
 2. Navigate into the "myauth" folder
-3. Run `auth migrate`
-4. Run `auth simplewiki_migrate_v1_1`
+3. Run `python manage.py migrate`
+4. Run `python manage.py simplewiki_migrate_v1_1`
 5. Done
 
 ## Additional information
